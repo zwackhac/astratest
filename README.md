@@ -18,3 +18,6 @@ Open this repository in Android Studio, or run the GitHub Actions workflow **Bui
 
 ## Security
 Do not put OpenAI API keys in the Android app or commit them to this repository. Use a backend service to hold secrets. Only modify game files you own or are authorized to modify, and keep backups before any future patching work.
+
+## GitHub write-access test
+- Successful test commit made through the connected GitHub integration.
